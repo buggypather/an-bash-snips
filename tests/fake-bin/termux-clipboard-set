@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Test stand-in: notes what was copied.
+printf "termux-clipboard-set [%s]\n" "$(cat)" >>"$CALLS"

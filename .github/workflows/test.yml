@@ -1,0 +1,11 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint (shellcheck)
+        run: shellcheck -x -P SCRIPTDIR -s bash lib/*.sh triggers/*.sh actions/*.sh recipes/*.sh tests/run.sh tests/fake-bin/*
+      - name: Try every snippet (with stand-ins for Termux:API)
+        run: bash tests/run.sh

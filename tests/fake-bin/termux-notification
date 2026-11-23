@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Test stand-in: notes how it was called.
+printf "%s" "$(basename "$0")" >>"$CALLS"; for a in "$@"; do printf " [%s]" "$a" >>"$CALLS"; done; echo >>"$CALLS"

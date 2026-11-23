@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Test stand-in: what the phone would say.
+cat "$FIXTURES/notifications.json"
